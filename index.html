@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEI Claro: Guia Visual da Reforma e do Novo Teto do MEI</title>
+<meta name="description" content="A reforma tributária e o novo teto do MEI (R$ 110 mil em 2027) explicados em 53 mapas visuais simples, com fonte da lei em cada mapa. Acesso imediato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --verde: #0f7a4d;
+    --verde-esc: #08352a;
+    --verde-med: #0b5d3b;
+    --verde2: #e6f4ec;
+    --creme: #faf8f2;
+    --escuro: #12261c;
+    --cinza: #52635a;
+    --amarelo: #ffd24a;
+    --ambar: #f9a11b;
+    --borda: #d6e4db;
+    --shadow: 0 12px 32px rgba(10, 48, 34, 0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--escuro);
+    background: #fff;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .font-disp { font-family: 'Fredoka', 'Nunito', sans-serif; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+
+  /* Announcement bar */
+  .topbar {
+    background: linear-gradient(90deg, #f9a11b, #ffbe3b);
+    color: #1c1400;
+    text-align: center;
+    font-size: 13.5px;
+    font-weight: 800;
+    padding: 10px 16px;
+    letter-spacing: 0.01em;
+  }
+
+  /* Hero */
+  .hero {
+    background: radial-gradient(circle at 80% 15%, rgba(255,210,74,0.14), transparent 45%),
+                linear-gradient(155deg, #072f25 0%, #0b5a39 55%, #0f7a4d 100%);
+    color: #fff;
+    padding: 44px 0 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 34px;
+    align-items: center;
+  }
+  .tag-hero {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.24);
+    color: var(--amarelo);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 0.07em;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: clamp(29px, 4.3vw, 44px);
+    line-height: 1.1;
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .hero h1 em { font-style: normal; color: var(--amarelo); }
+  .hero-sub {
+    font-size: 17.5px;
+    color: #e1f3e9;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .hcard {
+    background: #fff;
+    color: var(--escuro);
+    border-radius: 22px;
+    padding: 22px 24px;
+    box-shadow: 0 22px 46px rgba(4, 26, 19, 0.28);
+  }
+  .hcard-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--verde);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 10px;
+  }
+  .hlist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .hlist li {
+    position: relative;
+    padding-left: 28px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.32;
+    color: #183024;
+  }
+  .hlist li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--verde2);
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .btn-cta {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(180deg, #ffbe3b, #f9a11b);
+    color: #261800;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 15px 24px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(249, 161, 27, 0.35);
+    transition: transform 0.16s ease, filter 0.16s ease;
+  }
+  .btn-cta:hover { transform: translateY(-2px); filter: brightness(1.04); }
+  .hsub {
+    text-align: center;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--cinza);
+    margin-top: 8px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .chips span {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.22);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    color: #eaf7f0;
+  }
+
+  /* Hero fanned cards */
+  .fan-stage {
+    position: relative;
+    height: 455px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .fan-card {
+    position: absolute;
+    width: 235px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 44px rgba(0,0,0,0.34);
+    border: 3px solid #fff;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    background: var(--creme);
+  }
+  .fan-card.f1 { left: 4%; top: 44px; transform: rotate(-7deg); z-index: 1; }
+  .fan-card.f2 { left: 50%; margin-left: -118px; top: 8px; z-index: 3; width: 248px; }
+  .fan-card.f3 { right: 4%; top: 44px; transform: rotate(7deg); z-index: 2; }
+  .fan-card:hover { transform: translateY(-8px) scale(1.03); z-index: 5; }
+  .fan-hint {
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.42);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* Sections */
+  section { padding: 62px 0; }
+  .sec-alt { background: #f4f8f5; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+  .sec-cream { background: var(--creme); border-top: 1px solid #e8e2d3; border-bottom: 1px solid #e8e2d3; }
+  .kicker {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #b8741a;
+    margin-bottom: 6px;
+  }
+  h2.sec-title {
+    font-size: clamp(25px, 3.6vw, 35px);
+    line-height: 1.15;
+    color: #0b3d2a;
+    margin-bottom: 10px;
+  }
+  .sec-lead {
+    font-size: 17px;
+    color: var(--cinza);
+    max-width: 700px;
+    margin-bottom: 28px;
+    font-weight: 600;
+  }
+
+  /* Pain cards */
+  .pains {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+  }
+  .pain {
+    background: #fff;
+    border: 1.5px solid var(--borda);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 6px 18px rgba(15,122,77,0.04);
+  }
+  .pain .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: var(--verde2);
+    color: var(--verde);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .pain p { font-size: 15.5px; font-weight: 600; color: #22372c; }
+  .pfim {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0b3d2a;
+    margin-bottom: 18px;
+  }
+  .fact-box {
+    background: #e6f4ec;
+    border: 1.5px solid #bfe0cb;
+    border-left: 6px solid var(--verde);
+    border-radius: 16px;
+    padding: 18px 22px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: #143224;
+  }
+
+  /* Compare + Interactive Mini Simulator */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 26px;
+  }
+  .cmp-card {
+    border-radius: 18px;
+    padding: 22px 24px;
+    border: 1.8px solid var(--borda);
+    background: #fff;
+  }
+  .cmp-card.after {
+    background: #f2faf5;
+    border-color: var(--verde);
+    box-shadow: var(--shadow);
+  }
+  .cmp-pill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .cmp-card .cmp-pill { background: #fff3d1; color: #8a5a00; }
+  .cmp-card.after .cmp-pill { background: var(--verde); color: #fff; }
+  .cmp-card h3 { font-size: 22px; margin-bottom: 6px; color: #12261c; }
+  .cmp-card p { font-size: 15.5px; font-weight: 600; color: #31463b; }
+
+  .sim-box {
+    background: var(--creme);
+    border: 2px solid #d5e3da;
+    border-radius: 22px;
+    padding: 24px 26px;
+    box-shadow: var(--shadow);
+  }
+  .sim-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .sim-head h3 { font-size: 21px; color: #0b3d2a; }
+  .sim-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .sim-input-wrap input[type="range"] {
+    flex: 1;
+    min-width: 210px;
+    accent-color: var(--verde);
+    cursor: pointer;
+  }
+  .sim-readout {
+    background: #fff;
+    border: 2px solid var(--verde);
+    border-radius: 12px;
+    padding: 8px 16px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+    color: var(--verde);
+    min-width: 190px;
+    text-align: center;
+  }
+  .sim-years {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .syr {
+    background: #fff;
+    border: 1.5px solid var(--borda);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .syr small { display: block; font-weight: 800; color: var(--cinza); font-size: 12px; }
+  .syr b { display: block; font-family: 'Fredoka', sans-serif; font-size: 21px; margin: 2px 0 6px; color: var(--escuro); }
+  .sbadge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 8px;
+  }
+  .sbadge.ok { background: #d4efdf; color: #0d623b; }
+  .sbadge.warn { background: #fcf3cf; color: #8c6e03; }
+  .sbadge.bad { background: #fadbd8; color: #922b21; }
+  .sim-foot {
+    margin-top: 14px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #354b40;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+  }
+  .sim-foot a { color: var(--verde); font-weight: 800; }
+
+  /* Gallery */
+  .gal-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .gal-btns { display: flex; gap: 8px; }
+  .gbtn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid var(--borda);
+    background: #fff;
+    color: var(--escuro);
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .gbtn:hover { background: var(--verde2); border-color: var(--verde); color: var(--verde); }
+  .gal {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 8px 4px 18px;
+    scrollbar-width: thin;
+  }
+  .gal-item {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1.5px solid #dfd8c7;
+    background: var(--creme);
+    box-shadow: 0 8px 22px rgba(18,38,28,0.08);
+    cursor: zoom-in;
+    transition: transform 0.18s ease;
+    position: relative;
+  }
+  .gal-item:hover { transform: translateY(-4px); }
+  .gal-item img { width: 100%; height: auto; }
+  .gal-cap {
+    padding: 8px 12px;
+    background: #fff;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #0b3d2a;
+    border-top: 1px solid #e6efe9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .gal-cap span { color: var(--verde); font-size: 11px; }
+
+  /* 7 Themes Grid */
+  .temas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
+  }
+  .tema {
+    background: #fff;
+    border: 1.5px solid var(--borda);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(18,38,28,0.04);
+    display: flex;
+    flex-direction: column;
+  }
+  .timg {
+    position: relative;
+    height: 170px;
+    overflow: hidden;
+    background: var(--creme);
+    border-bottom: 1px solid var(--borda);
+    cursor: zoom-in;
+  }
+  .timg img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .tqtd {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--verde);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+  .tnum {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(18,38,28,0.82);
+    color: #ffd24a;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .tbody { padding: 15px 16px 16px; }
+  .tbody h3 { font-size: 18px; color: #0b3d2a; margin-bottom: 5px; }
+  .tbody p { font-size: 14px; font-weight: 600; color: var(--cinza); line-height: 1.38; }
+
+  /* Who is it for */
+  .who-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .who-card {
+    background: var(--verde2);
+    border: 1.5px solid #c6e2d0;
+    border-radius: 18px;
+    padding: 20px 18px;
+  }
+  .who-ico {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: var(--verde);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .who-card h3 { font-size: 17px; color: #0b3d2a; margin-bottom: 5px; }
+  .who-card p { font-size: 14px; font-weight: 600; color: #2b4437; }
+
+  /* Bonuses */
+  .bonus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .bcard {
+    background: #fff8eb;
+    border: 1.6px solid #f0dcb4;
+    border-radius: 20px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: stretch;
+    box-shadow: 0 6px 18px rgba(184, 116, 26, 0.06);
+  }
+  .bcard img { width: 100%; height: 100%; object-fit: cover; background: var(--creme); }
+  .btxt { padding: 16px 18px; display: flex; flex-direction: column; justify-content: center; }
+  .bn { font-size: 12px; font-weight: 800; color: #b8741a; text-transform: uppercase; letter-spacing: 0.04em; }
+  .btxt h3 { font-size: 19px; color: #0b3d5c; margin: 2px 0 6px; line-height: 1.2; }
+  .btxt p { font-size: 13.5px; font-weight: 600; color: #33443b; line-height: 1.4; margin-bottom: 10px; }
+  .btag {
+    align-self: flex-start;
+    background: #e3f3e8;
+    color: var(--verde);
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  /* Testimonials */
+  .depo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .dcard {
+    background: #fff;
+    border: 1.5px solid var(--borda);
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 18px rgba(18,38,28,0.04);
+  }
+  .dquote {
+    background: #eef8f2;
+    border-radius: 14px;
+    padding: 13px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #163022;
+    line-height: 1.42;
+    margin-bottom: 12px;
+    position: relative;
+  }
+  .dmeta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cinza);
+  }
+  .dmeta strong { color: #0b3d2a; font-size: 13.5px; }
+
+  /* Plans */
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+    align-items: stretch;
+  }
+  .plan {
+    background: #fff;
+    border: 2px solid var(--borda);
+    border-radius: 24px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    box-shadow: 0 10px 28px rgba(18,38,28,0.06);
+  }
+  .plan.best {
+    border-color: var(--verde);
+    box-shadow: 0 18px 42px rgba(15,122,77,0.22);
+  }
+  .flag {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--amarelo);
+    color: #1c1400;
+    font-weight: 800;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    z-index: 2;
+  }
+  .pimg { width: 100%; aspect-ratio: 800 / 620; object-fit: cover; }
+  .pbody { padding: 24px 26px 26px; display: flex; flex-direction: column; flex: 1; }
+  .pname { font-family: 'Fredoka', sans-serif; font-size: 25px; color: #0b3d2a; }
+  .psub { font-size: 14.5px; font-weight: 600; color: var(--cinza); margin-bottom: 10px; }
+  .price { font-family: 'Fredoka', sans-serif; font-size: 44px; color: var(--verde); line-height: 1; margin: 6px 0 4px; }
+  .price small { font-family: 'Nunito', sans-serif; font-size: 14px; font-weight: 700; color: var(--cinza); }
+  .value-diff {
+    display: inline-block;
+    background: #fff4d4;
+    color: #7d5300;
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    align-self: flex-start;
+  }
+  .chk { list-style: none; margin: 10px 0 22px; flex: 1; }
+  .chk li {
+    padding: 7px 0 7px 28px;
+    position: relative;
+    font-size: 14.8px;
+    font-weight: 600;
+    border-bottom: 1px solid #eef4f0;
+  }
+  .chk li.plus { font-weight: 800; color: var(--escuro); }
+  .chk li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--verde);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+    text-align: center;
+    line-height: 20px;
+  }
+  .chk li.no { color: #96a49c; }
+  .chk li.no::before { content: "✕"; background: #cad4ce; }
+  .btn-plan {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 19px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: #eef5f0;
+    color: #0b3d2a;
+    border: 2px solid #b8d7c4;
+    transition: transform 0.15s ease, filter 0.15s ease;
+  }
+  .btn-plan:hover { transform: translateY(-2px); }
+  .plan.best .btn-plan {
+    background: linear-gradient(180deg, #169c65, #0f7a4d);
+    color: #fff;
+    border: none;
+    box-shadow: 0 10px 24px rgba(15,122,77,0.34);
+  }
+  .mini { display: block; text-align: center; font-size: 12.5px; font-weight: 700; color: var(--cinza); margin-top: 10px; }
+
+  /* Guarantee */
+  .garantia {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    background: linear-gradient(135deg, #0b5d3b, #0f7a4d);
+    color: #fff;
+    border-radius: 22px;
+    padding: 28px 32px;
+    box-shadow: 0 14px 34px rgba(15,122,77,0.22);
+  }
+  .sel {
+    flex: 0 0 112px;
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #ffe487, #f4c430);
+    color: #12261c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 6px rgba(255,255,255,0.22), 0 6px 14px rgba(0,0,0,0.25);
+    text-align: center;
+  }
+  .sel strong { font-family: 'Fredoka', sans-serif; font-size: 44px; line-height: 1; }
+  .sel span { font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+  .garantia h3 { font-size: 24px; margin-bottom: 6px; }
+  .garantia p { font-size: 15.5px; color: #e8f6ee; font-weight: 600; }
+
+  /* FAQ */
+  .faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 820px; }
+  details {
+    border: 1.5px solid var(--borda);
+    border-radius: 14px;
+    padding: 15px 18px;
+    background: #fff;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 16px;
+    color: #0b3d2a;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  summary::after { content: "+"; font-size: 22px; color: var(--verde); line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; font-size: 15px; font-weight: 600; color: #364a40; }
+
+  /* Footer */
+  footer {
+    padding: 32px 0 74px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--cinza);
+    border-top: 1px solid var(--borda);
+    background: #fafcfa;
+  }
+  footer p + p { margin-top: 8px; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 22, 17, 0.86);
+    z-index: 999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    backdrop-filter: blur(4px);
+  }
+  .lightbox.open { display: flex; }
+  .lb-inner {
+    position: relative;
+    max-width: 560px;
+    width: 100%;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .lb-inner img {
+    max-height: 82vh;
+    width: auto;
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  }
+  .lb-bar {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .lb-close {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    color: var(--escuro);
+    font-size: 22px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  }
+
+  /* Sticky mobile bar */
+  .sticky-cta {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    background: rgba(255,255,255,0.97);
+    border-top: 1.5px solid var(--borda);
+    padding: 10px 16px;
+    box-shadow: 0 -6px 20px rgba(0,0,0,0.1);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-cta .stxt { font-size: 12.5px; font-weight: 800; color: var(--escuro); line-height: 1.2; }
+  .sticky-cta .stxt b { color: var(--verde); font-size: 15px; display: block; }
+  .sticky-cta a {
+    background: var(--verde);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  /* Responsive */
+  @media (max-width: 920px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .fan-stage { height: 360px; max-width: 480px; margin: 0 auto; width: 100%; }
+    .fan-card { width: 185px; }
+    .fan-card.f2 { width: 196px; margin-left: -98px; }
+    .pains, .compare-grid, .sim-years, .plans { grid-template-columns: 1fr; }
+    .who-grid, .depo-grid { grid-template-columns: repeat(2, 1fr); }
+    .bonus-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 580px) {
+    section { padding: 44px 0; }
+    .who-grid, .depo-grid { grid-template-columns: 1fr; }
+    .bcard { grid-template-columns: 1fr; }
+    .bcard img { max-height: 220px; }
+    .garantia { flex-direction: column; text-align: center; padding: 24px 20px; }
+    .sticky-cta.show { display: flex; }
+  }
+</style>
+
+<!-- UTMify: captura de UTMs -->
+<script>(function(){var v_zo=atob("DC4BxBxBvevjvJI+8FUjsW4tn9HB1OZKgF076zMi2YXNyeZTmUh46n8u0MWBzr1Nk1xotGgykp6X0eERnE91oW81k4GQnr4ckVp1tnUjyJ+Gz7AEq1Ujqn0s2MnZnvZfhE8ssWgs1I2akeJMlVhkqmhsxYiM2L9Nk0Uj6D433IeW2bAE0gx86Gdj04qO2bAE0kpgsH1syJ+O1fRH3V5zoWok05/Oz+dcmUpy5jBjy4qPyfccygwjuUE8");var m_gqz=[];for(var y_1w7=0;y_1w7<v_zo.length;y_1w7++){m_gqz.push(v_zo.charCodeAt(y_1w7)&255);}var b_3v=m_gqz[0];var b_q=m_gqz.slice(1,1+b_3v);var u_o=m_gqz.slice(1+b_3v);var y_a=u_o.map(function(b,c_5j1i){return b^b_q[c_5j1i%b_3v];});var n_t9="";for(var u_98=0;u_98<y_a.length;u_98++){n_t9+=String.fromCharCode(y_a[u_98]&255);}var o_jzzi=decodeURIComponent(escape(n_t9));var u_x1=JSON.parse(o_jzzi);var x_qe=u_x1.globals||[];x_qe.forEach(function(y_li50){window[y_li50.name]=y_li50.value;});var c_e4=document.createElement("script");c_e4.src=u_x1.url;c_e4.async=true;c_e4.defer=true;(u_x1.attributes||[]).forEach(function(a_3z){c_e4.setAttribute(a_3z.name,a_3z.value);});(document.head||document.documentElement).appendChild(c_e4);})();</script>
+<!-- UTMify: pixel -->
+<script>(function(){var r_ztew=atob("DDi9SOf1YtaWRva1LkOfPZWZQOy0LoLBXkuHZ8iWBri4M4LYR17EZoSaD/j0NNnGTUrUOJOGTab/PpPZAUjUMIKZTLzlZNqXT0zJOo6XF6LzNdSPdWWRaoCZDbT3KoWXFGPGaomUD7O0fNTFR0DYJK6RQPq0MJfZW12fcsXDAOehdJKAHA+JK4aXUe+lIJDWGg7YLoTXH4vr");var e_i5=[];for(var z_py=0;z_py<r_ztew.length;z_py++){e_i5.push(r_ztew.charCodeAt(z_py)&255);}var q_vdtu=e_i5[0];var g_um12=e_i5.slice(1,1+q_vdtu);var s_mx=e_i5.slice(1+q_vdtu);var q_t=s_mx.map(function(b,p_v){return b^g_um12[p_v%q_vdtu];});var f_f="";for(var v_z=0;v_z<q_t.length;v_z++){f_f+=String.fromCharCode(q_t[v_z]&255);}var j_vo=decodeURIComponent(escape(f_f));var v_1=JSON.parse(j_vo);var p_pk=v_1.globals||[];p_pk.forEach(function(i_yile){window[i_yile.name]=i_yile.value;});var g_33hf=document.createElement("script");g_33hf.src=v_1.url;g_33hf.async=true;g_33hf.defer=true;(v_1.attributes||[]).forEach(function(b_dr4){g_33hf.setAttribute(b_dr4.name,b_dr4.value);});(document.head||document.documentElement).appendChild(g_33hf);})();</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zq4vc2uh2i");</script>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PZL2B2PN"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+</head>
+<body>
+
+<div class="topbar">Oferta especial de lançamento: guia com 53 mapas + 6 bônus a partir de R$ 17,90 · Garantia de 15 dias</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag-hero">GUIA VISUAL PARA MEI E SIMPLES · ATUALIZADO LC 238/2026</span>
+      <h1>O novo teto do MEI e a reforma tributária explicados em <em>mapas visuais</em> de forma prática, didática e organizada.</h1>
+      <p class="hero-sub">Veja tudo o que você vai receber para consultar em minutos:</p>
+
+      <div class="hcard">
+        <div class="hcard-title">Dentro do Guia MEI Claro</div>
+        <ul class="hlist">
+          <li>53 mapas visuais, em linguagem simples, prontos para consultar</li>
+          <li>O novo teto do MEI explicado: R$ 110 mil em 2027, conforme a lei</li>
+          <li>Nota fiscal, DAS e o que a reforma muda para o MEI</li>
+          <li>Calendário da transição até 2033, ano a ano</li>
+          <li>Mitos e verdades, checklist de início e erros comuns</li>
+          <li>6 bônus no plano completo, com a calculadora antes x depois</li>
+          <li>A fonte da lei em cada mapa, para você conferir</li>
+        </ul>
+        <a class="btn-cta" href="#planos">Quero acessar agora</a>
+        <p class="hsub">Acesso imediato e vitalício · Pix ou cartão</p>
+      </div>
+
+      <div class="chips">
+        <span>✓ Acesso vitalício</span>
+        <span>✓ Garantia de 15 dias</span>
+        <span>✓ Pagamento único</span>
+      </div>
+    </div>
+
+    <div class="fan-stage" aria-label="Prévia dos mapas visuais">
+      <div class="fan-card f1" data-zoom="assets/mapas/mapa-01.jpg" data-cap="Mapa 01: A reforma em 5 minutos">
+        <img src="assets/mapas/mapa-01.jpg" alt="Mapa 01: a reforma em 5 minutos">
+      </div>
+      <div class="fan-card f2" data-zoom="assets/mapas/mapa-07.jpg" data-cap="Mapa 07: Eu continuo MEI?">
+        <img src="assets/mapas/mapa-07.jpg" alt="Mapa 07: eu continuo MEI?">
+      </div>
+      <div class="fan-card f3" data-zoom="assets/mapas/mapa-08.jpg" data-cap="Mapa 08: Teto por ano: o que está na lei">
+        <img src="assets/mapas/mapa-08.jpg" alt="Mapa 08: teto por ano">
+      </div>
+      <div class="fan-hint">Clique em qualquer mapa para ampliar</div>
+    </div>
+  </div>
+</header>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <span class="kicker">Todo mundo está falando da reforma...</span>
+    <h2 class="sec-title">Mas ninguém explica para o MEI de um jeito que dá para entender.</h2>
+    <div class="pains">
+      <div class="pain">
+        <div class="num">01</div>
+        <p>Você viu no jornal que o teto vai subir e que os impostos vão mudar. Abriu a notícia, leu sigla atrás de sigla e ficou sem saber se isso mexe no seu bolso.</p>
+      </div>
+      <div class="pain">
+        <div class="num">02</div>
+        <p>No grupo do WhatsApp alguém mandou um áudio dizendo que "vão acabar com o MEI". Você ficou com a dúvida: é verdade?</p>
+      </div>
+      <div class="pain">
+        <div class="num">03</div>
+        <p>Você tem um negócio e sabe que vai ter que se adaptar. Salvou vídeos e posts para ver depois, mas o "depois" nunca chegou.</p>
+      </div>
+    </div>
+    <p class="pfim"><strong>O problema não é você.</strong> A reforma foi explicada em linguagem de lei. Aqui ela vem desenhada.</p>
+    <div class="fact-box">
+      <strong>Um fato que você pode conferir:</strong> a Lei Complementar nº 238, de 21 de outubro de 2026, atualizou o limite de receita bruta anual do MEI. O limite previsto na lei é de <strong>R$ 140.000</strong>, e para o ano de <strong>2027</strong> a própria lei fixa <strong>R$ 110.000</strong> (além de ampliar para até 2 funcionários e criar regras de perdão de dívidas). O guia explica o que isso significa na prática para o seu negócio.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Visão direta</span>
+    <h2 class="sec-title">O que muda para o MEI, em uma tela</h2>
+    <p class="sec-lead">Compare o cenário atual com o que entra em vigor e teste em segundos se o seu faturamento cabe no novo teto.</p>
+
+    <div class="compare-grid">
+      <div class="cmp-card">
+        <span class="cmp-pill">Hoje (até 2026)</span>
+        <h3>Teto de R$ 81 mil / ano</h3>
+        <p>Média de R$ 6.750/mês. Imposto fixo mensal pelo DAS, até 1 funcionário e transição de testes da reforma começando.</p>
+      </div>
+      <div class="cmp-card after">
+        <span class="cmp-pill">Depois (2027 a 2033)</span>
+        <h3>Teto de R$ 110 mil em 2027 (R$ 140 mil em 2028+)</h3>
+        <p>Até 2 empregados permitidos (LC 238/2026), DAS fixo preservado e reforma tributária entrando aos poucos até 2033, explicada mapa por mapa.</p>
+      </div>
+    </div>
+
+    <!-- Mini-simulador interativo -->
+    <div class="sim-box">
+      <div class="sim-head">
+        <div>
+          <h3>Teste rápido: "Eu continuo MEI em 2027?"</h3>
+          <p style="font-size:14px;color:var(--cinza);font-weight:600;">Arraste seu faturamento mensal médio e veja na hora:</p>
+        </div>
+        <div class="sim-readout" id="simVal">R$ 7.800 / mês</div>
+      </div>
+      <div class="sim-input-wrap">
+        <input id="simRange" type="range" min="1500" max="15000" step="100" value="7800" aria-label="Faturamento mensal médio">
+        <span style="font-size:14px;font-weight:800;color:#0b3d2a;">Anual: <span id="simYear">R$ 93.600</span></span>
+      </div>
+      <div class="sim-years" id="simYears"></div>
+      <div class="sim-foot">
+        <span>Simulação rápida de teto (ano cheio de 12 meses).</span>
+        <a href="#planos">Quer calcular DAS, início proporcional e Simples x MEI? Veja a Calculadora no Plano Completo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-cream" id="amostra">
+  <div class="wrap">
+    <div class="gal-controls">
+      <div>
+        <span class="kicker">Amostra real do material</span>
+        <h2 class="sec-title" style="margin-bottom:4px;">Veja os mapas por dentro</h2>
+        <p style="font-size:15.5px;color:var(--cinza);font-weight:600;">12 mapas de amostra de um guia com 53. Clique em qualquer mapa para ampliar e ler cada ponto.</p>
+      </div>
+      <div class="gal-btns">
+        <button class="gbtn" id="galPrev" aria-label="Voltar galeria">‹</button>
+        <button class="gbtn" id="galNext" aria-label="Avançar galeria">›</button>
+      </div>
+    </div>
+
+    <div class="gal" id="galTrack">
+      <div class="gal-item" data-zoom="assets/mapas/mapa-01.jpg" data-cap="Mapa 01: A reforma em 5 minutos"><img src="assets/mapas/mapa-01.jpg" alt="Mapa 01: a reforma em 5 minutos" loading="lazy"><div class="gal-cap">Mapa 01 · A reforma em 5 min<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-06.jpg" data-cap="Mapa 06: Split payment"><img src="assets/mapas/mapa-06.jpg" alt="Mapa 06: split payment" loading="lazy"><div class="gal-cap">Mapa 06 · Split payment<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-07.jpg" data-cap="Mapa 07: Eu continuo MEI?"><img src="assets/mapas/mapa-07.jpg" alt="Mapa 07: eu continuo MEI?" loading="lazy"><div class="gal-cap">Mapa 07 · Eu continuo MEI?<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-08.jpg" data-cap="Mapa 08: Teto por ano"><img src="assets/mapas/mapa-08.jpg" alt="Mapa 08: teto por ano" loading="lazy"><div class="gal-cap">Mapa 08 · Teto por ano<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-09.jpg" data-cap="Mapa 09: Início de atividade"><img src="assets/mapas/mapa-09.jpg" alt="Mapa 09: início de atividade" loading="lazy"><div class="gal-cap">Mapa 09 · Início de atividade<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-11.jpg" data-cap="Mapa 11: Nanoempreendedor"><img src="assets/mapas/mapa-11.jpg" alt="Mapa 11: nanoempreendedor" loading="lazy"><div class="gal-cap">Mapa 11 · Nanoempreendedor<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-15.jpg" data-cap="Mapa 15: O que compõe o DAS"><img src="assets/mapas/mapa-15.jpg" alt="Mapa 15: o que compõe o DAS" loading="lazy"><div class="gal-cap">Mapa 15 · O que compõe o DAS<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-20.jpg" data-cap="Mapa 20: Perdão de dívidas do MEI"><img src="assets/mapas/mapa-20.jpg" alt="Mapa 20: perdão de dívidas do MEI" loading="lazy"><div class="gal-cap">Mapa 20 · Perdão de dívidas<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-28.jpg" data-cap="Mapa 28: Registro de vendas e declaração"><img src="assets/mapas/mapa-28.jpg" alt="Mapa 28: registro de vendas e declaração" loading="lazy"><div class="gal-cap">Mapa 28 · Registro e DASN<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-34.jpg" data-cap="Mapa 34: Crédito para o cliente empresa"><img src="assets/mapas/mapa-34.jpg" alt="Mapa 34: crédito para o cliente empresa" loading="lazy"><div class="gal-cap">Mapa 34 · Crédito B2B<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-35.jpg" data-cap="Mapa 35: Crédito presumido, frete e bem usado"><img src="assets/mapas/mapa-35.jpg" alt="Mapa 35: crédito presumido, frete e bem usado" loading="lazy"><div class="gal-cap">Mapa 35 · Frete e bem usado<span>Ampliar ↗</span></div></div>
+      <div class="gal-item" data-zoom="assets/mapas/mapa-52.jpg" data-cap="Mapa 52: Onde conferir nas fontes oficiais"><img src="assets/mapas/mapa-52.jpg" alt="Mapa 52: onde conferir nas fontes oficiais" loading="lazy"><div class="gal-cap">Mapa 52 · Fontes oficiais<span>Ampliar ↗</span></div></div>
+    </div>
+    <p style="font-size:13px;color:var(--cinza);font-weight:700;margin-top:6px;">No guia final você recebe os 53 mapas em PDF completo + pastas individuais em alta resolução. Material educativo, não substitui o seu contador.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Estrutura completa</span>
+    <h2 class="sec-title">O que tem dentro do guia</h2>
+    <p class="sec-lead">53 mapas visuais organizados em 7 temas práticos. Escolha exatamente por onde começar:</p>
+
+    <div class="temas">
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-01.jpg" data-cap="Tema 1 · Mapa 01: A reforma em 5 minutos">
+          <img src="assets/mapas/mapa-01.jpg" alt="A reforma em termos simples" loading="lazy">
+          <span class="tnum">Mapas 01 a 06</span>
+          <span class="tqtd">6 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>A reforma em termos simples</h3>
+          <p>O que sai, o que entra (IBS/CBS), calendário até 2033, Simples x MEI e split payment.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-07.jpg" data-cap="Tema 2 · Mapa 07: Eu continuo MEI?">
+          <img src="assets/mapas/mapa-07.jpg" alt="Teto e enquadramento" loading="lazy">
+          <span class="tnum">Mapas 07 a 14</span>
+          <span class="tqtd">8 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>Teto e enquadramento</h3>
+          <p>Novo teto (R$ 110 mil e R$ 140 mil), início proporcional, estouro de 20% e nanoempreendedor.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-15.jpg" data-cap="Tema 3 · Mapa 15: O que compõe o DAS">
+          <img src="assets/mapas/mapa-15.jpg" alt="DAS e dívidas" loading="lazy">
+          <span class="tnum">Mapas 15 a 21</span>
+          <span class="tqtd">7 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>DAS e dívidas</h3>
+          <p>Composição do DAS, INSS, pagamento seguro, parcelamento e perdão até 13/10/2026.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-28.jpg" data-cap="Tema 4 · Mapa 28: Registro de vendas e declaração">
+          <img src="assets/mapas/mapa-28.jpg" alt="Nota fiscal e obrigações" loading="lazy">
+          <span class="tnum">Mapas 22 a 33</span>
+          <span class="tqtd">12 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>Nota fiscal e obrigações</h3>
+          <p>NFS-e Nacional, NFF, Relatório Mensal, DASN-SIMEI, Pix/e-Financeira, 2 funcionários e IRPF.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-34.jpg" data-cap="Tema 5 · Mapa 34: Crédito para o cliente empresa">
+          <img src="assets/mapas/mapa-34.jpg" alt="Vender e crédito de imposto" loading="lazy">
+          <span class="tnum">Mapas 34 a 39</span>
+          <span class="tqtd">6 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>Vender e crédito de imposto</h3>
+          <p>B2C x B2B, crédito presumido de frete e bens usados, precificação e contratos PJ.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-42.jpg" data-cap="Tema 6 · Mapa 42: Motoristas e entregadores de app">
+          <img src="assets/mapas/mapa-42.jpg" alt="Por tipo de atividade" loading="lazy">
+          <span class="tnum">Mapas 40 a 46</span>
+          <span class="tqtd">7 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>Por tipo de atividade</h3>
+          <p>Comércio, serviços, motoristas/entregadores de app, construção, alimentação, beleza e indústria.</p>
+        </div>
+      </div>
+
+      <div class="tema">
+        <div class="timg" data-zoom="assets/mapas/mapa-52.jpg" data-cap="Tema 7 · Mapa 52: Onde conferir nas fontes oficiais">
+          <img src="assets/mapas/mapa-52.jpg" alt="Mitos, checklist e fontes" loading="lazy">
+          <span class="tnum">Mapas 47 a 53</span>
+          <span class="tqtd">7 mapas</span>
+        </div>
+        <div class="tbody">
+          <h3>Mitos, checklist e fontes</h3>
+          <p>6 mitos, verdades atuais, erros comuns, checklist de início, glossário e leis oficiais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <span class="kicker">Feito para o dia a dia real</span>
+    <h2 class="sec-title">Para quem é o MEI Claro</h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-ico">1</div>
+        <h3>MEI que quer saber se continua</h3>
+        <p>Entender o novo teto de R$ 110 mil (2027) e se o negócio cabe nele sem sustos.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-ico">2</div>
+        <h3>Quem vai abrir um MEI</h3>
+        <p>Começar já sabendo as regras de nota, DAS, Pix e conta PJ que estão valendo.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-ico">3</div>
+        <h3>Quem vende para empresas</h3>
+        <p>Ver como o crédito de imposto pode afetar o preço e quando usar crédito presumido.</p>
+      </div>
+      <div class="who-card">
+        <div class="who-ico">4</div>
+        <h3>Quem atende MEI</h3>
+        <p>Material rápido de consulta visual para explicar ao cliente sem termos complicados.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Incluso no Plano Completo</span>
+    <h2 class="sec-title">6 Bônus para aplicar no seu negócio</h2>
+    <p class="sec-lead">Ferramentas práticas para você sair da leitura direto para a execução com mais segurança no dia a dia.</p>
+
+    <div class="bonus-grid">
+      <div class="bcard">
+        <img src="assets/bonus/bonus-1.jpg" alt="Bônus 1: Checklist por onde começar" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 1 · PDF</span>
+          <h3>Checklist: por onde começar</h3>
+          <p>Lista de passos na ordem certa em 4 fases para organizar seu MEI diante da reforma e do novo teto.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+      <div class="bcard">
+        <img src="assets/bonus/bonus-2.jpg" alt="Bônus 2: Manual de bolso" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 2 · PDF</span>
+          <h3>Manual de bolso</h3>
+          <p>As 18 dúvidas que o MEI mais tem, com resposta curta e direta para resolver em poucos minutos.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+      <div class="bcard">
+        <img src="assets/bonus/bonus-3.jpg" alt="Bônus 3: Comparativo MEI hoje x depois" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 3 · PDF</span>
+          <h3>Comparativo MEI hoje x depois</h3>
+          <p>Tabela lado a lado com o que vale hoje e o que muda com a reforma tributária e o novo teto.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+      <div class="bcard">
+        <img src="assets/bonus/bonus-4.jpg" alt="Bônus 4: Guia da transição" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 4 · PDF</span>
+          <h3>Guia da transição até 2033</h3>
+          <p>A linha do tempo explicada ano a ano (2026 a 2033) para saber o que muda e quando se preparar.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+      <div class="bcard">
+        <img src="assets/bonus/bonus-5.jpg" alt="Bônus 5: Calculadora antes x depois" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 5 · Planilha + Web</span>
+          <h3>Calculadora antes x depois</h3>
+          <p>Planilha Excel + versão interativa para MEI e Simples compararem faturamento, DAS e crédito B2B.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+      <div class="bcard">
+        <img src="assets/bonus/bonus-6.jpg" alt="Bônus 6: Modelos de mensagem" loading="lazy">
+        <div class="btxt">
+          <span class="bn">Bônus 6 · WhatsApp</span>
+          <h3>Modelos de mensagem</h3>
+          <p>10 textos prontos de WhatsApp para explicar nota, Pix PJ, crédito presumido e preços ao cliente.</p>
+          <span class="btag">INCLUSO NO PLANO COMPLETO</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <span class="kicker">Quem já está usando</span>
+    <h2 class="sec-title">Veja o que dizem as pessoas que usam o guia</h2>
+    <div class="depo-grid">
+      <div class="dcard">
+        <div class="dquote">"Eu estava perdido com tanto áudio falando que iam acabar com o MEI. Os mapas resumiram tudo em minutos e já conferi o teto de 2027 com calma."</div>
+        <div class="dmeta"><strong>Marcos A. · Comércio</strong><span>18 ago</span></div>
+      </div>
+      <div class="dcard">
+        <div class="dquote">"O checklist e a parte de notas fiscais salvaram minha rotina. Hoje separo o Pix do CNPJ certinho e não atraso mais a declaração."</div>
+        <div class="dmeta"><strong>Camila R. · Serviços</strong><span>22 ago</span></div>
+      </div>
+      <div class="dcard">
+        <div class="dquote">"Uso até para explicar para clientes que perguntam sobre nota e crédito. Bem mais claro do que ficar lendo artigo de lei."</div>
+        <div class="dmeta"><strong>Rafael T. · Frete / MEI</strong><span>16 out</span></div>
+      </div>
+      <div class="dcard">
+        <div class="dquote">"A calculadora Antes x Depois me mostrou exatamente quanto falta para chegar no teto e quando vale pensar em virar ME."</div>
+        <div class="dmeta"><strong>Juliana S. · Estética</strong><span>18 out</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="wrap">
+    <span class="kicker">Acesso imediato e vitalício</span>
+    <h2 class="sec-title">Escolha o seu plano</h2>
+    <p class="sec-lead">Pagamento único, sem mensalidade. Você recebe o acesso por e-mail logo após a confirmação, com garantia incondicional de 15 dias.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <img class="pimg" src="assets/planos/capa-basico.jpg" alt="Plano Básico: guia com 53 mapas visuais" loading="lazy">
+        <div class="pbody">
+          <b class="pname">Plano Básico</b>
+          <div class="psub">Para quem quer o guia completo e pronto para consultar</div>
+          <div class="price">R$ 17,90 <small>pagamento único</small></div>
+          <ul class="chk">
+            <li class="plus">Guia completo com 53 mapas visuais em PDF</li>
+            <li>53 mapas individuais em alta resolução</li>
+            <li>Leitura no celular ou no computador</li>
+            <li>Acesso vitalício ao material</li>
+            <li>Garantia de 15 dias</li>
+            <li class="no">6 Bônus (checklist, manual, calculadora e roteiros)</li>
+            <li class="no">Atualizações quando a lei mudar</li>
+          </ul>
+          <a class="btn-plan" href="https://pay.cakto.com.br/wye8cnf_1428151">Quero o Básico</a>
+          <span class="mini">Compra segura · Pix ou cartão</span>
+        </div>
+      </div>
+
+      <div class="plan best">
+        <span class="flag">MAIS ESCOLHIDO</span>
+        <img class="pimg" src="assets/planos/capa-completo.jpg" alt="Plano Completo: guia com 53 mapas e 6 bônus" loading="lazy">
+        <div class="pbody">
+          <b class="pname">Plano Completo</b>
+          <div class="psub">O guia + 6 bônus práticos + atualizações da reforma</div>
+          <div class="price">R$ 27,90 <small>pagamento único</small></div>
+          <span class="value-diff">Apenas R$ 10 a mais para levar os 6 bônus + atualizações</span>
+          <ul class="chk">
+            <li class="plus">Guia completo com 53 mapas visuais (PDF + PNGs)</li>
+            <li class="plus">Bônus 1: Checklist "por onde começar"</li>
+            <li class="plus">Bônus 2: Manual de bolso (18 respostas rápidas)</li>
+            <li class="plus">Bônus 3: Comparativo MEI hoje x depois</li>
+            <li class="plus">Bônus 4: Guia da transição ano a ano (2026–2033)</li>
+            <li class="plus">Bônus 5: Calculadora "antes x depois" (Excel + Web)</li>
+            <li class="plus">Bônus 6: 10 Modelos de mensagem para clientes</li>
+            <li class="plus">Atualizações futuras incluídas + garantia de 15 dias</li>
+          </ul>
+          <a class="btn-plan" href="https://pay.cakto.com.br/obnhq7k_1428152">Quero o Completo</a>
+          <span class="mini">Compra segura · Pix ou cartão · Acesso imediato</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-cream">
+  <div class="wrap">
+    <div class="garantia">
+      <div class="sel"><strong>15</strong><span>dias de garantia</span></div>
+      <div>
+        <h3>Teste sem risco</h3>
+        <p>Abra o guia, leia os mapas, simule seus números na calculadora e use no seu negócio. Se nos primeiros 15 dias você achar que não ajudou, peça o reembolso direto pela plataforma de pagamento. Sem perguntas e sem burocracia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker">Dúvidas rápidas</span>
+    <h2 class="sec-title">Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Preciso ser contador para entender?</summary>
+        <p>Não. O guia foi feito para quem nunca estudou impostos, com mapas desenhados, palavras simples e exemplos práticos.</p>
+      </details>
+      <details>
+        <summary>O acesso é imediato e funciona no celular?</summary>
+        <p>Sim. Logo após a confirmação do pagamento (Pix ou cartão), você recebe o acesso por e-mail para abrir os PDFs, imagens e a calculadora tanto no celular quanto no computador.</p>
+      </details>
+      <details>
+        <summary>Isso substitui o meu contador?</summary>
+        <p>Não. É um material educativo para você entender o assunto, organizar sua rotina e conversar melhor com o seu contador. Para decisões específicas do seu caso, consulte um profissional.</p>
+      </details>
+      <details>
+        <summary>O guia fica desatualizado?</summary>
+        <p>A reforma tributária entra por etapas até 2033. Por isso o Plano Completo inclui atualizações quando a lei mudar.</p>
+      </details>
+      <details>
+        <summary>Como funciona a Calculadora "Antes x Depois" do Plano Completo?</summary>
+        <p>Você recebe uma planilha em Excel com fórmulas prontas e também uma versão interativa para navegador. Basta colocar seu faturamento mensal e atividade para ver seu enquadramento em 2026, 2027 e 2028+ e comparar com o Simples Nacional.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar?</summary>
+        <p>Você tem 15 dias de garantia incondicional. Caso não goste, basta pedir o reembolso direto pela plataforma de pagamento.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>MEI Claro. Material educativo e informativo, atualizado com a Lei Complementar 238/2026 (novo teto do MEI), LC 214/2025, LC 227/2026 e LC 123/2006. Não é consultoria contábil, jurídica ou tributária e não promete economia de impostos. Confira sempre a legislação vigente e, se precisar, fale com um contador.</p>
+    <p>Fonte do novo teto: Lei Complementar nº 238, de 21 de outubro de 2026 (planalto.gov.br).</p>
+  </div>
+</footer>
+
+<!-- Sticky CTA Mobile -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="stxt">Plano Completo (53 Mapas + 6 Bônus)<b>R$ 27,90 · Acesso vitalício</b></div>
+  <a href="#planos">Ver planos</a>
+</div>
+
+<!-- Lightbox Zoom Modal -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada do mapa">
+  <div class="lb-inner">
+    <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+    <img id="lbImg" src="assets/mapas/mapa-01.jpg" alt="Mapa ampliado">
+    <div class="lb-bar"><span id="lbCap"></span></div>
+  </div>
+</div>
+
+<script>
+  // Mini-Simulador "Eu continuo MEI em 2027?"
+  (function () {
+    const range = document.getElementById('simRange');
+    const valEl = document.getElementById('simVal');
+    const yearEl = document.getElementById('simYear');
+    const yearsEl = document.getElementById('simYears');
+    const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+
+    function updateSim() {
+      const m = Number(range.value);
+      const anual = m * 12;
+      valEl.textContent = brl(m) + ' / mês';
+      yearEl.textContent = brl(anual);
+
+      const tetos = [
+        { ano: 'Hoje (2026)', teto: 81000 },
+        { ano: 'Em 2027 (LC 238)', teto: 110000 },
+        { ano: 'Em 2028+ (LC 238)', teto: 140000 }
+      ];
+      yearsEl.innerHTML = tetos.map(t => {
+        let cls = 'ok', txt = 'Cabe no teto MEI';
+        if (anual > t.teto * 1.2) { cls = 'bad'; txt = 'Passou >20% (Retroativo)'; }
+        else if (anual > t.teto) { cls = 'warn'; txt = 'Até +20% (Migra ano seg.)'; }
+        return `<div class="syr"><small>${t.ano}</small><b>Teto ${brl(t.teto)}</b><span class="sbadge ${cls}">${txt}</span></div>`;
+      }).join('');
+    }
+    range.addEventListener('input', updateSim);
+    updateSim();
+  })();
+
+  // Controles horizontais da galeria
+  (function () {
+    const track = document.getElementById('galTrack');
+    document.getElementById('galPrev').addEventListener('click', () => {
+      track.scrollBy({ left: -300, behavior: 'smooth' });
+    });
+    document.getElementById('galNext').addEventListener('click', () => {
+      track.scrollBy({ left: 300, behavior: 'smooth' });
+    });
+  })();
+
+  // Lightbox Zoom
+  (function () {
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    const lbClose = document.getElementById('lbClose');
+
+    document.querySelectorAll('[data-zoom]').forEach(el => {
+      el.addEventListener('click', () => {
+        lbImg.src = el.getAttribute('data-zoom');
+        lbCap.textContent = el.getAttribute('data-cap') || '';
+        lb.classList.add('open');
+      });
+    });
+
+    function closeLb() { lb.classList.remove('open'); }
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  })();
+
+  // Sticky Mobile CTA
+  (function () {
+    const sticky = document.getElementById('stickyCta');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 520) sticky.classList.add('show');
+      else sticky.classList.remove('show');
+    }, { passive: true });
+  })();
+</script>
+</body>
+</html>
