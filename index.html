@@ -1529,7 +1529,7 @@
             <li class="no">6 Bônus (checklist, manual, calculadora e roteiros)</li>
             <li class="no">Atualizações quando a lei mudar</li>
           </ul>
-          <a class="btn-plan" id="btnBasico" href="https://pay.lowify.com.br/checkout?product_id=adOMKV">Quero o Básico</a>
+          <button type="button" class="btn-plan" id="btnBasico" style="width:100%;cursor:pointer;">Quero o Básico</button>
           <span class="mini">Compra segura · Pix ou cartão</span>
         </div>
       </div>
@@ -1723,8 +1723,6 @@
 
     function openUpgrade(e) {
       e.preventDefault();
-      // Preserva exatamente o link (e UTMs da UTMify) do botão Básico
-      if (keepBtn && btnBasico.href) keepBtn.href = btnBasico.href;
       modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
