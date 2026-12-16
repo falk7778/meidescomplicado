@@ -875,6 +875,182 @@
     box-shadow: 0 6px 16px rgba(0,0,0,0.3);
   }
 
+  /* Upgrade Modal (R$ 14,90 -> R$ 17,90 Completo) */
+  .up-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 22, 17, 0.82);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .up-modal.open { display: flex; }
+  .up-card {
+    position: relative;
+    width: 100%;
+    max-width: 470px;
+    max-height: 92vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 24px;
+    border: 2.5px solid var(--verde);
+    box-shadow: 0 26px 64px rgba(0,0,0,0.42);
+    animation: upPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes upPop {
+    from { opacity: 0; transform: scale(0.94) translateY(10px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+  .up-head {
+    background: linear-gradient(145deg, #073528, #0f7a4d);
+    color: #fff;
+    padding: 22px 24px 18px;
+    text-align: center;
+    position: relative;
+  }
+  .up-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .up-close:hover { background: rgba(255,255,255,0.28); }
+  .up-pill {
+    display: inline-block;
+    background: var(--amarelo);
+    color: #1c1400;
+    font-size: 11.5px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .up-head h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+    line-height: 1.15;
+    margin-bottom: 6px;
+  }
+  .up-head p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #e3f4ea;
+  }
+  .up-body { padding: 20px 24px 22px; }
+  .up-price-box {
+    background: var(--creme);
+    border: 1.8px dashed #e6b622;
+    border-radius: 16px;
+    padding: 12px 16px;
+    text-align: center;
+    margin-bottom: 14px;
+  }
+  .up-old {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #7c8b83;
+    text-decoration: line-through;
+  }
+  .up-new {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    line-height: 1.05;
+    color: var(--verde);
+  }
+  .up-new small {
+    font-family: 'Nunito', sans-serif;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--cinza);
+  }
+  .up-diff {
+    display: inline-block;
+    margin-top: 4px;
+    background: #dff4e7;
+    color: #0b5d3b;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .up-list {
+    list-style: none;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .up-list li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #173023;
+    line-height: 1.3;
+  }
+  .up-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: var(--verde);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .up-cta {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(180deg, #ffbe3b, #f9a11b);
+    color: #261800;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 18.5px;
+    padding: 15px 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 22px rgba(249, 161, 27, 0.34);
+    transition: transform 0.15s ease;
+  }
+  .up-cta:hover { transform: translateY(-2px); }
+  .up-skip {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--cinza);
+    text-decoration: underline;
+    padding: 4px;
+  }
+  .up-skip:hover { color: var(--escuro); }
+  @media (max-width: 480px) {
+    .up-head { padding: 18px 18px 14px; }
+    .up-head h3 { font-size: 22px; }
+    .up-body { padding: 16px 18px 18px; }
+    .up-new { font-size: 34px; }
+    .up-cta { font-size: 17px; padding: 14px 14px; }
+  }
+
   /* Sticky mobile bar */
   .sticky-cta {
     display: none;
@@ -1374,7 +1550,7 @@
         <div class="pbody">
           <b class="pname">Plano Básico</b>
           <div class="psub">Para quem quer o guia completo e pronto para consultar</div>
-          <div class="price">R$ 17,90 <small>pagamento único</small></div>
+          <div class="price">R$ 14,90 <small>pagamento único</small></div>
           <ul class="chk">
             <li class="plus">Guia completo com 53 mapas visuais em PDF</li>
             <li>53 mapas individuais em alta resolução</li>
@@ -1384,7 +1560,7 @@
             <li class="no">6 Bônus (checklist, manual, calculadora e roteiros)</li>
             <li class="no">Atualizações quando a lei mudar</li>
           </ul>
-          <a class="btn-plan" href="https://pay.cakto.com.br/wye8cnf_1428151">Quero o Básico</a>
+          <a class="btn-plan" id="btnBasico" href="https://pay.lowify.com.br/checkout?product_id=adOMKV">Quero o Básico</a>
           <span class="mini">Compra segura · Pix ou cartão</span>
         </div>
       </div>
@@ -1395,7 +1571,7 @@
         <div class="pbody">
           <b class="pname">Plano Completo</b>
           <div class="psub">O guia + 6 bônus práticos + atualizações da reforma</div>
-          <div class="price">R$ 27,90 <small>pagamento único</small></div>
+          <div class="price">R$ 24,90 <small>pagamento único</small></div>
           <span class="value-diff">Apenas R$ 10 a mais para levar os 6 bônus + atualizações</span>
           <ul class="chk">
             <li class="plus">Guia completo com 53 mapas visuais (PDF + PNGs)</li>
@@ -1407,7 +1583,7 @@
             <li class="plus">Bônus 6: 10 Modelos de mensagem para clientes</li>
             <li class="plus">Atualizações futuras incluídas + garantia de 15 dias</li>
           </ul>
-          <a class="btn-plan" href="https://pay.cakto.com.br/obnhq7k_1428152">Quero o Completo</a>
+          <a class="btn-plan" href="https://pay.lowify.com.br/checkout?product_id=gYGBM3">Quero o Completo</a>
           <span class="mini">Compra segura · Pix ou cartão · Acesso imediato</span>
         </div>
       </div>
@@ -1470,7 +1646,7 @@
 
 <!-- Sticky CTA Mobile -->
 <div class="sticky-cta" id="stickyCta">
-  <div class="stxt">Plano Completo (53 Mapas + 6 Bônus)<b>R$ 27,90 · Acesso vitalício</b></div>
+  <div class="stxt">Plano Completo (53 Mapas + 6 Bônus)<b>R$ 24,90 · Acesso vitalício</b></div>
   <a href="#planos">Ver planos</a>
 </div>
 
@@ -1480,6 +1656,34 @@
     <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
     <img id="lbImg" src="mapa-01.jpg" alt="Mapa ampliado">
     <div class="lb-bar"><span id="lbCap"></span></div>
+  </div>
+</div>
+
+<!-- Popup Oferta de Upgrade (R$ 14,90 -> R$ 17,90 Completo) -->
+<div class="up-modal" id="upgradeModal" role="dialog" aria-modal="true" aria-labelledby="upTitle">
+  <div class="up-card">
+    <div class="up-head">
+      <button class="up-close" id="upClose" aria-label="Fechar oferta">×</button>
+      <span class="up-pill">OFERTA ESPECIAL ANTES DE SAIR</span>
+      <h3 id="upTitle">Espere! Leve o Plano Completo por apenas R$ 17,90</h3>
+      <p>Por só + R$ 3,00 você desbloqueia todos os 6 bônus e as atualizações da reforma.</p>
+    </div>
+    <div class="up-body">
+      <div class="up-price-box">
+        <div class="up-old">De R$ 24,90 por apenas</div>
+        <div class="up-new">R$ 17,90 <small>pagamento único</small></div>
+        <span class="up-diff">Economize R$ 7,00 agora — só R$ 3,00 a mais que o Básico</span>
+      </div>
+      <ul class="up-list">
+        <li>Guia completo com 53 mapas visuais (PDF + PNGs)</li>
+        <li>Bônus 1 a 4: Checklist, Manual de Bolso, Comparativo e Guia 2033</li>
+        <li>Bônus 5 e 6: Calculadora "Antes x Depois" + 10 Roteiros WhatsApp</li>
+        <li>Atualizações futuras incluídas + 15 dias de garantia</li>
+      </ul>
+      <!-- Substitua o product_id abaixo caso crie um checkout específico de R$ 17,90 na Lowify -->
+      <a class="up-cta" id="btnUpgrade1790" href="https://pay.lowify.com.br/checkout?product_id=gYGBM3">Sim! Quero o Completo por R$ 17,90</a>
+      <a class="up-skip" id="btnKeepBasico" href="https://pay.lowify.com.br/checkout?product_id=adOMKV">Não, obrigado. Quero apenas o Plano Básico por R$ 14,90</a>
+    </div>
   </div>
 </div>
 
@@ -1544,6 +1748,34 @@
     lbClose.addEventListener('click', closeLb);
     lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  })();
+
+  // Popup de Upgrade (ao clicar no Básico R$ 14,90 -> oferta Completo R$ 17,90)
+  (function () {
+    const btnBasico = document.getElementById('btnBasico');
+    const modal = document.getElementById('upgradeModal');
+    const closeBtn = document.getElementById('upClose');
+    const keepBtn = document.getElementById('btnKeepBasico');
+
+    if (!btnBasico || !modal) return;
+
+    function openUpgrade(e) {
+      e.preventDefault();
+      // Preserva exatamente o link (e UTMs da UTMify) do botão Básico
+      if (keepBtn && btnBasico.href) keepBtn.href = btnBasico.href;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeUpgrade() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    btnBasico.addEventListener('click', openUpgrade);
+    closeBtn.addEventListener('click', closeUpgrade);
+    modal.addEventListener('click', e => { if (e.target === modal) closeUpgrade(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) closeUpgrade(); });
   })();
 
   // Sticky Mobile CTA
