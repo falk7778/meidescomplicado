@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MEI Claro: Guia Visual da Reforma e do Novo Teto do MEI</title>
+<title>MEI Descomplicado: Guia Visual da Reforma e do Novo Teto do MEI</title>
 <meta name="description" content="A reforma tributária e o novo teto do MEI (R$ 110 mil em 2027) explicados em 53 mapas visuais simples, com fonte da lei em cada mapa. Acesso imediato.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,6 +44,59 @@
     font-weight: 800;
     padding: 10px 16px;
     letter-spacing: 0.01em;
+  }
+
+  /* Brand Header Bar */
+  .brandbar {
+    background: #fff;
+    border-bottom: 1px solid var(--borda);
+    padding: 10px 0;
+  }
+  .brandbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand-logo {
+    height: 54px;
+    width: auto;
+    display: block;
+  }
+  .brand-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .brand-nav a.navlink {
+    text-decoration: none;
+    color: #21372c;
+    font-size: 14.5px;
+    font-weight: 800;
+    transition: color 0.15s;
+  }
+  .brand-nav a.navlink:hover { color: var(--verde); }
+  .brand-nav a.navcta {
+    text-decoration: none;
+    background: var(--verde);
+    color: #fff;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15.5px;
+    padding: 9px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(15, 122, 77, 0.22);
+  }
+  .brand-nav a.navcta:hover { filter: brightness(1.07); }
+  .footer-logo {
+    height: 50px;
+    width: auto;
+    margin: 0 auto 14px;
+  }
+  @media (max-width: 680px) {
+    .brand-nav a.navlink { display: none; }
+    .brand-logo { height: 42px; }
+    .brand-nav a.navcta { font-size: 14px; padding: 8px 14px; }
   }
 
   /* Hero */
@@ -878,6 +931,19 @@
 
 <div class="topbar">Oferta especial de lançamento: guia com 53 mapas + 6 bônus a partir de R$ 17,90 · Garantia de 15 dias</div>
 
+<div class="brandbar">
+  <div class="wrap brandbar-inner">
+    <a href="#" aria-label="MEI Descomplicado">
+      <img class="brand-logo" src="logo_mei_descomplicado_horizontal.png" alt="MEI Descomplicado - Guia Visual">
+    </a>
+    <nav class="brand-nav" aria-label="Navegação rápida">
+      <a class="navlink" href="#amostra">Mapas por dentro</a>
+      <a class="navlink" href="#planos">Bônus e Planos</a>
+      <a class="navcta" href="#planos">Quero acessar</a>
+    </nav>
+  </div>
+</div>
+
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
@@ -886,7 +952,7 @@
       <p class="hero-sub">Veja tudo o que você vai receber para consultar em minutos:</p>
 
       <div class="hcard">
-        <div class="hcard-title">Dentro do Guia MEI Claro</div>
+        <div class="hcard-title">Dentro do Guia MEI Descomplicado</div>
         <ul class="hlist">
           <li>53 mapas visuais, em linguagem simples, prontos para consultar</li>
           <li>O novo teto do MEI explicado: R$ 110 mil em 2027, conforme a lei</li>
@@ -1117,7 +1183,7 @@
 <section class="sec-alt">
   <div class="wrap">
     <span class="kicker">Feito para o dia a dia real</span>
-    <h2 class="sec-title">Para quem é o MEI Claro</h2>
+    <h2 class="sec-title">Para quem é o MEI Descomplicado</h2>
     <div class="who-grid">
       <div class="who-card">
         <div class="who-ico">1</div>
@@ -1333,7 +1399,8 @@
 
 <footer>
   <div class="wrap">
-    <p>MEI Claro. Material educativo e informativo, atualizado com a Lei Complementar 238/2026 (novo teto do MEI), LC 214/2025, LC 227/2026 e LC 123/2006. Não é consultoria contábil, jurídica ou tributária e não promete economia de impostos. Confira sempre a legislação vigente e, se precisar, fale com um contador.</p>
+    <img class="footer-logo" src="logo_mei_descomplicado_horizontal.png" alt="MEI Descomplicado" loading="lazy">
+    <p>MEI Descomplicado. Material educativo e informativo, atualizado com a Lei Complementar 238/2026 (novo teto do MEI), LC 214/2025, LC 227/2026 e LC 123/2006. Não é consultoria contábil, jurídica ou tributária e não promete economia de impostos. Confira sempre a legislação vigente e, se precisar, fale com um contador.</p>
     <p>Fonte do novo teto: Lei Complementar nº 238, de 21 de outubro de 2026 (planalto.gov.br).</p>
   </div>
 </footer>
