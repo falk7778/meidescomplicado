@@ -621,42 +621,28 @@
     border-radius: 999px;
   }
 
-  /* Testimonials */
-  .depo-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-  }
-  .dcard {
-    background: #fff;
-    border: 1.5px solid var(--borda);
+  /* Testimonials Carousel */
+  .depo-slide {
+    flex: 0 0 245px;
+    scroll-snap-align: start;
     border-radius: 18px;
-    padding: 18px;
+    overflow: hidden;
+    border: 1.5px solid var(--borda);
+    background: #111b21;
+    box-shadow: 0 8px 22px rgba(18,38,28,0.08);
+    cursor: zoom-in;
+    transition: transform 0.18s ease;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    box-shadow: 0 6px 18px rgba(18,38,28,0.04);
   }
-  .dquote {
-    background: #eef8f2;
-    border-radius: 14px;
-    padding: 13px 14px;
-    font-size: 14px;
-    font-weight: 600;
-    color: #163022;
-    line-height: 1.42;
-    margin-bottom: 12px;
-    position: relative;
+  .depo-slide:hover { transform: translateY(-4px); }
+  .depo-slide img {
+    width: 100%;
+    height: 430px;
+    object-fit: contain;
+    background: #111b21;
+    display: block;
   }
-  .dmeta {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 12px;
-    font-weight: 800;
-    color: var(--cinza);
-  }
-  .dmeta strong { color: #0b3d2a; font-size: 13.5px; }
 
   /* Plans */
   .plans {
@@ -1073,7 +1059,7 @@
     .fan-card.f2 { width: 196px; margin-left: -98px; }
     .pains, .compare-grid, .sim-years, .plans { grid-template-columns: 1fr; }
     .plan.best { order: -1; }
-    .who-grid, .depo-grid { grid-template-columns: repeat(2, 1fr); }
+    .who-grid { grid-template-columns: repeat(2, 1fr); }
     .bonus-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 580px) {
@@ -1099,13 +1085,15 @@
     .chips span { font-size: 11.5px; padding: 4px 10px; }
     section { padding: 38px 0; }
     .sec-lead { font-size: 15.5px; margin-bottom: 20px; }
-    .pain, .cmp-card, .sim-box, .who-card, .dcard { padding: 18px 16px; }
+    .pain, .cmp-card, .sim-box, .who-card { padding: 18px 16px; }
     .sim-readout { width: 100%; font-size: 18px; }
     .sim-input-wrap input[type="range"] { min-width: 100%; height: 8px; }
     .gal-item { flex: 0 0 76vw; max-width: 280px; }
+    .depo-slide { flex: 0 0 74vw; max-width: 268px; }
+    .depo-slide img { height: 455px; }
     .temas { grid-template-columns: 1fr; gap: 14px; }
     .timg { height: 155px; }
-    .who-grid, .depo-grid { grid-template-columns: 1fr; gap: 12px; }
+    .who-grid { grid-template-columns: 1fr; gap: 12px; }
     .bcard { grid-template-columns: 1fr; }
     .bcard img { max-height: 205px; }
     .pbody { padding: 20px 18px 22px; }
@@ -1484,25 +1472,23 @@
 
 <section class="sec-alt">
   <div class="wrap">
-    <span class="kicker">Quem já está usando</span>
-    <h2 class="sec-title">Veja o que dizem as pessoas que usam o guia</h2>
-    <div class="depo-grid">
-      <div class="dcard">
-        <div class="dquote">"Eu estava perdido com tanto áudio falando que iam acabar com o MEI. Os mapas resumiram tudo em minutos e já conferi o teto de 2027 com calma."</div>
-        <div class="dmeta"><strong>Marcos A. · Comércio</strong><span>18 ago</span></div>
+    <div class="gal-controls">
+      <div>
+        <span class="kicker">Quem já está usando</span>
+        <h2 class="sec-title" style="margin-bottom:4px;">Veja o que dizem as pessoas que usam o guia</h2>
+        <p style="font-size:15.5px;color:var(--cinza);font-weight:600;">Deslize para ver os prints ou clique para ampliar.</p>
       </div>
-      <div class="dcard">
-        <div class="dquote">"O checklist e a parte de notas fiscais salvaram minha rotina. Hoje separo o Pix do CNPJ certinho e não atraso mais a declaração."</div>
-        <div class="dmeta"><strong>Camila R. · Serviços</strong><span>22 ago</span></div>
+      <div class="gal-btns">
+        <button class="gbtn" id="depoPrev" aria-label="Voltar depoimentos">‹</button>
+        <button class="gbtn" id="depoNext" aria-label="Avançar depoimentos">›</button>
       </div>
-      <div class="dcard">
-        <div class="dquote">"Uso até para explicar para clientes que perguntam sobre nota e crédito. Bem mais claro do que ficar lendo artigo de lei."</div>
-        <div class="dmeta"><strong>Rafael T. · Frete / MEI</strong><span>16 out</span></div>
-      </div>
-      <div class="dcard">
-        <div class="dquote">"A calculadora Antes x Depois me mostrou exatamente quanto falta para chegar no teto e quando vale pensar em virar ME."</div>
-        <div class="dmeta"><strong>Juliana S. · Estética</strong><span>18 out</span></div>
-      </div>
+    </div>
+
+    <div class="gal" id="depoTrack">
+      <div class="depo-slide" data-zoom="depo-1.jpg" data-cap="Depoimento · Melissa"><img src="depo-1.jpg" alt="Depoimento no WhatsApp de Melissa sobre o guia impresso" loading="lazy"><div class="gal-cap">Melissa · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-2.jpg" data-cap="Depoimento · Gustavo"><img src="depo-2.jpg" alt="Depoimento no WhatsApp de Gustavo sobre o guia impresso" loading="lazy"><div class="gal-cap">Gustavo · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-3.jpg" data-cap="Depoimento · Fernando"><img src="depo-3.jpg" alt="Depoimento no WhatsApp de Fernando sobre o guia impresso" loading="lazy"><div class="gal-cap">Fernando · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-4.jpg" data-cap="Depoimento · Patrícia"><img src="depo-4.jpg" alt="Depoimento no WhatsApp de Patrícia sobre o guia impresso" loading="lazy"><div class="gal-cap">Patrícia · WhatsApp<span>Ampliar ↗</span></div></div>
     </div>
   </div>
 </section>
@@ -1680,15 +1666,18 @@
     updateSim();
   })();
 
-  // Controles horizontais da galeria
+  // Controles horizontais das galerias (mapas e depoimentos)
   (function () {
-    const track = document.getElementById('galTrack');
-    document.getElementById('galPrev').addEventListener('click', () => {
-      track.scrollBy({ left: -300, behavior: 'smooth' });
-    });
-    document.getElementById('galNext').addEventListener('click', () => {
-      track.scrollBy({ left: 300, behavior: 'smooth' });
-    });
+    function bindCarousel(trackId, prevId, nextId, step) {
+      const track = document.getElementById(trackId);
+      const prev = document.getElementById(prevId);
+      const next = document.getElementById(nextId);
+      if (!track || !prev || !next) return;
+      prev.addEventListener('click', () => track.scrollBy({ left: -step, behavior: 'smooth' }));
+      next.addEventListener('click', () => track.scrollBy({ left: step, behavior: 'smooth' }));
+    }
+    bindCarousel('galTrack', 'galPrev', 'galNext', 300);
+    bindCarousel('depoTrack', 'depoPrev', 'depoNext', 280);
   })();
 
   // Lightbox Zoom
@@ -1742,7 +1731,7 @@
   (function () {
     const targets = document.querySelectorAll(
       'section .kicker, section .sec-title, section .sec-lead, .pain, .pfim, .fact-box, ' +
-      '.cmp-card, .sim-box, .gal-controls, .gal, .tema, .who-card, .bcard, .dcard, ' +
+      '.cmp-card, .sim-box, .gal-controls, .gal, .tema, .who-card, .bcard, ' +
       '.plan, .garantia, .faq-list details, footer .wrap'
     );
     const gridParents = new WeakMap();
@@ -1751,7 +1740,7 @@
       const p = el.parentElement;
       const idx = gridParents.get(p) || 0;
       gridParents.set(p, idx + 1);
-      if (el.matches('.pain, .cmp-card, .tema, .who-card, .bcard, .dcard, .faq-list details')) {
+      if (el.matches('.pain, .cmp-card, .tema, .who-card, .bcard, .faq-list details')) {
         el.style.setProperty('--d', Math.min(idx * 60, 180) + 'ms');
       }
     });
