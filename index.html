@@ -1119,17 +1119,6 @@
 </head>
 <body>
 
-<div class="topbar" id="offerBar">OFERTA ACABA EM (<span id="offerDate"></span>)</div>
-<script>
-  (function () {
-    var d = new Date();
-    var dd = String(d.getDate()).padStart(2, '0');
-    var mm = String(d.getMonth() + 1).padStart(2, '0');
-    var el = document.getElementById('offerDate');
-    if (el) el.textContent = dd + '/' + mm;
-  })();
-</script>
-
 <div class="brandbar">
   <div class="wrap brandbar-inner">
     <a href="#" aria-label="MEI Descomplicado">
@@ -1146,8 +1135,8 @@
 <header class="hero">
   <div class="wrap hero-center">
     <span class="tag-hero">GUIA VISUAL PARA MEI E SIMPLES · ATUALIZADO LC 238/2026</span>
-    <h1>O novo teto do MEI e a reforma tributária explicados em <em>mapas visuais</em> de forma prática, didática e organizada.</h1>
-    <p class="hero-sub">Veja tudo o que você vai receber:</p>
+    <h1>O teto do MEI vai para R$ 110 mil em 2027. Veja o que muda para você</h1>
+    <p class="hero-sub">53 mapas visuais sobre o novo teto e a reforma tributária. Veja o que você recebe:</p>
 
     <div class="hcard">
       <div class="fan-stage" aria-label="Prévia dos mapas visuais">
@@ -1172,6 +1161,7 @@
         <li>6 bônus no plano completo, com a calculadora antes x depois</li>
         <li>A fonte da lei em cada mapa, para você conferir</li>
       </ul>
+      <p style="text-align:center;font-weight:800;font-size:18px;margin:16px 0 0;">A partir de R$ 14,90, pagamento único</p>
       <a class="btn-cta" href="#planos">Quero acessar agora</a>
       <p class="hsub">Acesso imediato e vitalício · Pix ou cartão</p>
     </div>
@@ -1279,6 +1269,82 @@
       <div class="gal-item" data-zoom="mapa-52.jpg" data-cap="Mapa 52: Onde conferir nas fontes oficiais"><img src="mapa-52.jpg" alt="Mapa 52: onde conferir nas fontes oficiais" loading="lazy"><div class="gal-cap">Mapa 52 · Fontes oficiais<span>Ampliar ↗</span></div></div>
     </div>
     <p style="font-size:13px;color:var(--cinza);font-weight:700;margin-top:6px;">No guia final você recebe os 53 mapas em PDF completo + pastas individuais em alta resolução. Material educativo, não substitui o seu contador.</p>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="wrap">
+    <span class="kicker">Acesso imediato e vitalício</span>
+    <h2 class="sec-title">Escolha o seu plano</h2>
+    <p class="sec-lead">Pagamento único, sem mensalidade. Você recebe o acesso por e-mail logo após a confirmação, com garantia incondicional de 15 dias.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <img class="pimg" src="capa-basico.jpg" alt="Plano Básico: guia com 53 mapas visuais" loading="lazy">
+        <div class="pbody">
+          <b class="pname">Plano Básico</b>
+          <div class="psub">Para quem quer o guia completo e pronto para consultar</div>
+          <div class="price">R$ 14,90 <small>pagamento único</small></div>
+          <ul class="chk">
+            <li class="plus">Guia completo com 53 mapas visuais em PDF</li>
+            <li>53 mapas individuais em alta resolução</li>
+            <li>Leitura no celular ou no computador</li>
+            <li>Acesso vitalício ao material</li>
+            <li>Garantia de 15 dias</li>
+            <li class="no">6 Bônus (checklist, manual, calculadora e roteiros)</li>
+            <li class="no">Atualizações quando a lei mudar</li>
+          </ul>
+          <button type="button" class="btn-plan" id="btnBasico" style="width:100%;cursor:pointer;">Quero o Básico</button>
+          <span class="mini">Compra segura · Pix ou cartão</span>
+        </div>
+      </div>
+
+      <div class="plan best">
+        <span class="flag">MAIS ESCOLHIDO</span>
+        <img class="pimg" src="capa-completo.jpg" alt="Plano Completo: guia com 53 mapas e 6 bônus" loading="lazy">
+        <div class="pbody">
+          <b class="pname">Plano Completo</b>
+          <div class="psub">O guia + 6 bônus práticos + atualizações da reforma</div>
+          <div class="price">R$ 24,90 <small>pagamento único</small></div>
+          <span class="value-diff">Apenas R$ 10 a mais para levar os 6 bônus + atualizações</span>
+          <ul class="chk">
+            <li class="plus">Guia completo com 53 mapas visuais (PDF + PNGs)</li>
+            <li class="plus">Bônus 1: Checklist "por onde começar"</li>
+            <li class="plus">Bônus 2: Manual de bolso (18 respostas rápidas)</li>
+            <li class="plus">Bônus 3: Comparativo MEI hoje x depois</li>
+            <li class="plus">Bônus 4: Guia da transição ano a ano (2026–2033)</li>
+            <li class="plus">Bônus 5: Calculadora "antes x depois" (Excel + Web)</li>
+            <li class="plus">Bônus 6: 10 Modelos de mensagem para clientes</li>
+            <li class="plus">Atualizações futuras incluídas + garantia de 15 dias</li>
+          </ul>
+          <a class="btn-plan" href="https://pay.lowify.com.br/checkout?product_id=gYGBM3">Quero o Completo</a>
+          <span class="mini">Compra segura · Pix ou cartão · Acesso imediato</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="gal-controls">
+      <div>
+        <span class="kicker">Quem já está usando</span>
+        <h2 class="sec-title" style="margin-bottom:4px;">Veja o que dizem as pessoas que usam o guia</h2>
+        <p style="font-size:15.5px;color:var(--cinza);font-weight:600;">Deslize para ver os prints ou clique para ampliar.</p>
+      </div>
+      <div class="gal-btns">
+        <button class="gbtn" id="depoPrev" aria-label="Voltar depoimentos">‹</button>
+        <button class="gbtn" id="depoNext" aria-label="Avançar depoimentos">›</button>
+      </div>
+    </div>
+
+    <div class="gal" id="depoTrack">
+      <div class="depo-slide" data-zoom="depo-1.jpg" data-cap="Depoimento · Melissa"><img src="depo-1.jpg" alt="Depoimento no WhatsApp de Melissa sobre o guia impresso" loading="lazy"><div class="gal-cap">Melissa · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-2.jpg" data-cap="Depoimento · Gustavo"><img src="depo-2.jpg" alt="Depoimento no WhatsApp de Gustavo sobre o guia impresso" loading="lazy"><div class="gal-cap">Gustavo · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-3.jpg" data-cap="Depoimento · Fernando"><img src="depo-3.jpg" alt="Depoimento no WhatsApp de Fernando sobre o guia impresso" loading="lazy"><div class="gal-cap">Fernando · WhatsApp<span>Ampliar ↗</span></div></div>
+      <div class="depo-slide" data-zoom="depo-4.jpg" data-cap="Depoimento · Patrícia"><img src="depo-4.jpg" alt="Depoimento no WhatsApp de Patrícia sobre o guia impresso" loading="lazy"><div class="gal-cap">Patrícia · WhatsApp<span>Ampliar ↗</span></div></div>
+    </div>
   </div>
 </section>
 
@@ -1470,81 +1536,9 @@
   </div>
 </section>
 
-<section class="sec-alt">
-  <div class="wrap">
-    <div class="gal-controls">
-      <div>
-        <span class="kicker">Quem já está usando</span>
-        <h2 class="sec-title" style="margin-bottom:4px;">Veja o que dizem as pessoas que usam o guia</h2>
-        <p style="font-size:15.5px;color:var(--cinza);font-weight:600;">Deslize para ver os prints ou clique para ampliar.</p>
-      </div>
-      <div class="gal-btns">
-        <button class="gbtn" id="depoPrev" aria-label="Voltar depoimentos">‹</button>
-        <button class="gbtn" id="depoNext" aria-label="Avançar depoimentos">›</button>
-      </div>
-    </div>
 
-    <div class="gal" id="depoTrack">
-      <div class="depo-slide" data-zoom="depo-1.jpg" data-cap="Depoimento · Melissa"><img src="depo-1.jpg" alt="Depoimento no WhatsApp de Melissa sobre o guia impresso" loading="lazy"><div class="gal-cap">Melissa · WhatsApp<span>Ampliar ↗</span></div></div>
-      <div class="depo-slide" data-zoom="depo-2.jpg" data-cap="Depoimento · Gustavo"><img src="depo-2.jpg" alt="Depoimento no WhatsApp de Gustavo sobre o guia impresso" loading="lazy"><div class="gal-cap">Gustavo · WhatsApp<span>Ampliar ↗</span></div></div>
-      <div class="depo-slide" data-zoom="depo-3.jpg" data-cap="Depoimento · Fernando"><img src="depo-3.jpg" alt="Depoimento no WhatsApp de Fernando sobre o guia impresso" loading="lazy"><div class="gal-cap">Fernando · WhatsApp<span>Ampliar ↗</span></div></div>
-      <div class="depo-slide" data-zoom="depo-4.jpg" data-cap="Depoimento · Patrícia"><img src="depo-4.jpg" alt="Depoimento no WhatsApp de Patrícia sobre o guia impresso" loading="lazy"><div class="gal-cap">Patrícia · WhatsApp<span>Ampliar ↗</span></div></div>
-    </div>
-  </div>
-</section>
 
-<section id="planos">
-  <div class="wrap">
-    <span class="kicker">Acesso imediato e vitalício</span>
-    <h2 class="sec-title">Escolha o seu plano</h2>
-    <p class="sec-lead">Pagamento único, sem mensalidade. Você recebe o acesso por e-mail logo após a confirmação, com garantia incondicional de 15 dias.</p>
 
-    <div class="plans">
-      <div class="plan">
-        <img class="pimg" src="capa-basico.jpg" alt="Plano Básico: guia com 53 mapas visuais" loading="lazy">
-        <div class="pbody">
-          <b class="pname">Plano Básico</b>
-          <div class="psub">Para quem quer o guia completo e pronto para consultar</div>
-          <div class="price">R$ 14,90 <small>pagamento único</small></div>
-          <ul class="chk">
-            <li class="plus">Guia completo com 53 mapas visuais em PDF</li>
-            <li>53 mapas individuais em alta resolução</li>
-            <li>Leitura no celular ou no computador</li>
-            <li>Acesso vitalício ao material</li>
-            <li>Garantia de 15 dias</li>
-            <li class="no">6 Bônus (checklist, manual, calculadora e roteiros)</li>
-            <li class="no">Atualizações quando a lei mudar</li>
-          </ul>
-          <button type="button" class="btn-plan" id="btnBasico" style="width:100%;cursor:pointer;">Quero o Básico</button>
-          <span class="mini">Compra segura · Pix ou cartão</span>
-        </div>
-      </div>
-
-      <div class="plan best">
-        <span class="flag">MAIS ESCOLHIDO</span>
-        <img class="pimg" src="capa-completo.jpg" alt="Plano Completo: guia com 53 mapas e 6 bônus" loading="lazy">
-        <div class="pbody">
-          <b class="pname">Plano Completo</b>
-          <div class="psub">O guia + 6 bônus práticos + atualizações da reforma</div>
-          <div class="price">R$ 24,90 <small>pagamento único</small></div>
-          <span class="value-diff">Apenas R$ 10 a mais para levar os 6 bônus + atualizações</span>
-          <ul class="chk">
-            <li class="plus">Guia completo com 53 mapas visuais (PDF + PNGs)</li>
-            <li class="plus">Bônus 1: Checklist "por onde começar"</li>
-            <li class="plus">Bônus 2: Manual de bolso (18 respostas rápidas)</li>
-            <li class="plus">Bônus 3: Comparativo MEI hoje x depois</li>
-            <li class="plus">Bônus 4: Guia da transição ano a ano (2026–2033)</li>
-            <li class="plus">Bônus 5: Calculadora "antes x depois" (Excel + Web)</li>
-            <li class="plus">Bônus 6: 10 Modelos de mensagem para clientes</li>
-            <li class="plus">Atualizações futuras incluídas + garantia de 15 dias</li>
-          </ul>
-          <a class="btn-plan" href="https://pay.lowify.com.br/checkout?product_id=gYGBM3">Quero o Completo</a>
-          <span class="mini">Compra segura · Pix ou cartão · Acesso imediato</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="sec-cream">
   <div class="wrap">
